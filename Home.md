@@ -81,7 +81,6 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 ### User Interface Files
 1. /frontend/app/components/NewForm.vue
 2. /frontend/app/components/Tabs.vue
-3. Third
 
 ### Model Files (Database Access)
 1. /frontend/public/handleNewForm.py
@@ -90,8 +89,6 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 
 ### Controller Files (API or other)
 1. /frontend/app/router/router.js
-2. Second
-3. Third
 
 ## Languages used and skill gaps
 ### Languages
