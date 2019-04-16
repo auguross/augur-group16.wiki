@@ -1,4 +1,5 @@
 # Group 16 Sprint 1 Design Document
+# Austin Hales, Hamza Thabit, Yizhen
 
 ***
 
@@ -8,16 +9,19 @@
 ## Functional Requirements
 
 ***
-1. Insert Project Information
+1. User Requirement: User provides information about their project (Insert Project Information)
+* Functional Requirements
 * User shall be able to fill out form that provides newcomers with information about the project
 * The system shall retrieve the provided information and insert the information into the database
 
-2. View the Project Information
+2. User Requirement: Newcomer is able to view information about Projects (View the Project Information)
+* Functional Requirements
 * User shall be able to search for GitHub projects
 * If a user has previously provided information about the project, the system shall retrieve the information from the database
 * The system shall display the information on the web page
 
-3. Edit/ Update the Project Information
+3. User Requirement: User is able edit any information about a project (Edit/ Update the Project Information)
+* Functional Requirements:
 * System should retrieve the information previously provided
 * User shall edit any part of the information and click save
 * System shall then update the database
