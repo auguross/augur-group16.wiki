@@ -115,6 +115,6 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 1. Getting HTML and Python to work together
 2. Structure of Augur (frontend, backend, file structure)
 
-###Credits
+### Credits
 * Wiki Page: Austin
 * Edited/ Created Files: Austin
