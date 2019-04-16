@@ -84,12 +84,17 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 
 ### User Interface Files
 1. /frontend/app/components/NewForm.vue
+* Will display form for project information and display the information retrieved from database
 2. /frontend/app/components/Tabs.vue
+* Added NewForm to list of tabs to add NewForm to the navigation bar
 
 ### Model Files (Database Access)
 1. /frontend/public/handleNewForm.py
+* Will retrieve information from html form and insert into database
 2. /frontend/public/retrieveData.py
+* Will retrieve information from database and will display on web page
 3. /frontend/public/updateForm.py
+* Will be used to to update the database when user edits information
 
 ### Controller Files (API or other)
 1. /frontend/app/router/router.js
@@ -109,3 +114,7 @@ ALTER TABLE projects ADD CONSTRAINT fk_projects_2 FOREIGN KEY (id) REFERENCES pr
 ### Skill Gaps
 1. Getting HTML and Python to work together
 2. Structure of Augur (frontend, backend, file structure)
+
+###Credits
+* Wiki Page: Austin
+* Edited/ Created Files: Austin
