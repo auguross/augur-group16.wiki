@@ -83,9 +83,7 @@ augur/frontend/app/AugurAPI.js
 * When you came to office hours to get help: I went to office hours Thursday, Friday, Saturday, and Monday morning
 
 ### Nontechnical Issues
-1. Team Contributions
 
-Spoke to Dr. Goggins about this issue, and I can be more in depth in a team evaluation
 
 Credit:
 * Wiki Page: Austin
