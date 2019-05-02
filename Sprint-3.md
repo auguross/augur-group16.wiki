@@ -1,5 +1,5 @@
 # Group 16 Sprint 3
-# Austin Hales & Yizhen
+# Austin Hales, Hamza & Yizhen
 
 Sprint 3 To Do:
 1. GitHub Issues
