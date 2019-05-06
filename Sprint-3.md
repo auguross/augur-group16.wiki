@@ -45,6 +45,7 @@ frontend/public/app.css
 - Started adding css to information tab
 
 Older Edited Files
+
 [More Files](https://github.com/computationalmystic/augur-group16/blob/master/sprint4/newfile.txt)
 
 ## <a name="dev-instruct"></a>Developer Instructions
