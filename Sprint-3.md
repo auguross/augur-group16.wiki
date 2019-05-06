@@ -49,7 +49,7 @@ frontend/public/app.css
 [More Files](https://github.com/computationalmystic/augur-group16/blob/master/sprint4/newfile.txt)
 
 ## <a name="dev-instruct"></a>Developer Instructions
-[Developer Instructions](https://github.com/computationalmystic/augur-group16/issues)
+[Developer Instructions](https://github.com/computationalmystic/augur-group16/blob/master/Sprint3/developer-instructions.md)
 
 ## <a name="expected-project"></a>Expected Project to be delivered
 By the end of the semester, our group plans on having three use cases complete. First, we have already implemented the ability to retrieve and display information and languages used by GitHub Projects. Second, we plan on creating a graph that will display the prevalence of each language by showing the amount of bytes for each. Finally, we have started the process of allowing the end user to edit the project information and have the database updated. Our first 2 use cases will almost certainly be completed on time, while the 3rd is still questionable. The frontend and backend for the 3rd use case is essentially complete, we are just having issues connecting the two.
