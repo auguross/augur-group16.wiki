@@ -3,10 +3,15 @@
 
 ## Table of Contents
 [Deployment Environment](#deploy-enviro)
+
 [GitHub Issues](#github-issues)
+
 [Added Files](#added-files)
+
 [Edited Files](#edited-files)
+
 [Developer Instructions](#dev-instruct)
+
 [Project Expectations](#expected-project)
 
 
