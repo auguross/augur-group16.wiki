@@ -44,7 +44,7 @@ frontend/app/styles/ghdata.styl
 frontend/public/app.css
 - Started adding css to information tab
 
-####Older Edited Files
+### Older Edited Files
 
 [More Files](https://github.com/computationalmystic/augur-group16/blob/master/sprint4/newfile.txt)
 
